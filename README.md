@@ -34,7 +34,6 @@ Entreno modelos de lenguaje que corren en local, construyo asistentes que citan 
 | Proyecto | Qué es | Stack |
 |---|---|---|
 | [PortfolioIsmaelPR](https://github.com/Ismael-PR-99/PortfolioIsmaelPR) | Mi portfolio: estático, bilingüe y sin JS externo | Astro · TypeScript |
-| [E-CommerxoPIMO](https://github.com/Ismael-PR-99/E-CommerxoPIMO) | E-commerce con servicio de machine learning, CI y observabilidad | Spring Boot · React · Python |
 | [4bito](https://github.com/Ismael-PR-99/4bito) | E-commerce de camisetas de fútbol retro con panel de administración | Angular · Node · PostgreSQL |
 | [TiendaLego](https://github.com/Ismael-PR-99/TiendaLego) | Tienda LEGO con Astro SSR como BFF sobre una API propia | Astro · Express · Prisma |
 | [FisioApp](https://github.com/Ismael-PR-99/FisioApp) | Plataforma de salud con roles doctor y paciente | Django REST · React |
